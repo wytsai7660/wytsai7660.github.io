@@ -1,0 +1,11 @@
+---
+import Navbar from "../components/Navbar.astro";
+import BaseLayout from "./BaseLayout.astro";
+---
+
+<BaseLayout>
+  <Navbar />
+  <main class="container">
+    <slot />
+  </main>
+</BaseLayout>
