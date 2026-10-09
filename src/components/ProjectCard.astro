@@ -1,0 +1,61 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  link?: {
+    href: string;
+    text: string;
+  };
+}
+
+const { title, description, link } = Astro.props;
+---
+
+<article class="terminal-card">
+  <header>{title}</header>
+  <div>
+    <p>{description}</p>
+    {
+      link && (
+        <p class="link">
+          <a href={link.href} target="_blank" rel="noopener noreferrer">
+            {link.text}
+          </a>
+        </p>
+      )
+    }
+  </div>
+</article>
+
+<style>
+  .terminal-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .terminal-card > div:first-of-type {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .terminal-card > div:first-of-type > *:last-child {
+    margin-bottom: 0;
+  }
+
+  .link {
+    margin-top: auto; /* link always at the bottom */
+    display: flex;
+    gap: 1ch;
+    white-space: nowrap;
+  }
+
+  .link::before {
+    content: "Link:";
+  }
+
+  .link > a {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+</style>
