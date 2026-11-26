@@ -15,15 +15,13 @@ const { title, description, link } = Astro.props;
   <header>{title}</header>
   <div>
     <p>{description}</p>
-    {
-      link && (
-        <p class="link">
-          <a href={link.href} target="_blank" rel="noopener noreferrer">
-            {link.text}
-          </a>
-        </p>
-      )
-    }
+    {link && (
+      <p class="link">
+        <a href={link.href} target="_blank" rel="noopener noreferrer">
+          {link.text}
+        </a>
+      </p>
+    )}
   </div>
 </article>
 
