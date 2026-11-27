@@ -1,6 +1,7 @@
 ---
 import { Font } from "astro:assets";
 import "terminal.css";
+import "../styles/global.css";
 
 interface Props {
   title?: string;
@@ -34,22 +35,3 @@ const {
     <slot />
   </body>
 </html>
-
-<style>
-  /* Dark theme */
-  :global(:root) {
-    --font-stack: var(--font-jetbrains-mono), sans-serif;
-    --mono-font-stack: var(--font-jetbrains-mono), monospace;
-    --background-color: #222225;
-    --page-width: 64em;
-    --font-color: #e8e9ed;
-    --invert-font-color: #222225;
-    --primary-color: #62c4ff;
-    --secondary-color: #a3abba;
-    --tertiary-color: #a3abba;
-    --error-color: #ff3c74;
-    --progress-bar-background: #3f3f44;
-    --progress-bar-fill: #62c4ff;
-    --code-bg-color: #3f3f44;
-  }
-</style>
