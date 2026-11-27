@@ -26,34 +26,28 @@ const { title, description, link } = Astro.props;
 </article>
 
 <style>
-  .terminal-card {
+  article,
+  div {
     display: flex;
     flex-direction: column;
   }
 
-  .terminal-card > div:first-of-type {
+  div {
     flex: 1;
-    display: flex;
-    flex-direction: column;
   }
 
-  .terminal-card > div:first-of-type > *:last-child {
+  p:last-child {
     margin-bottom: 0;
   }
 
   .link {
     margin-top: auto; /* link always at the bottom */
-    display: flex;
-    gap: 1ch;
     white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .link::before {
-    content: "Link:";
-  }
-
-  .link > a {
-    overflow: hidden;
-    text-overflow: ellipsis;
+    content: "Link: ";
   }
 </style>
