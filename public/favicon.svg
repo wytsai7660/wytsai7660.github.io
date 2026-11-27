@@ -1,92 +1,19 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!-- Created with Inkscape (http://www.inkscape.org/) -->
-
-<svg
-   xmlns:dc="http://purl.org/dc/elements/1.1/"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   width="158.78561mm"
-   height="158.78561mm"
-   viewBox="0 0 158.78561 158.78561"
-   version="1.1"
-   id="svg8"
-   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
-   sodipodi:docname="running man.svg"
-   style="background-color:#fff">
-  <defs
-     id="defs2" />
-  <sodipodi:namedview
-     id="base"
-     pagecolor="#ffffff"
-     bordercolor="#666666"
-     borderopacity="1.0"
-     inkscape:pageopacity="0.0"
-     inkscape:pageshadow="2"
-     inkscape:zoom="0.98994949"
-     inkscape:cx="230.55031"
-     inkscape:cy="339.82662"
-     inkscape:document-units="mm"
-     inkscape:current-layer="g841"
-     showgrid="false"
-     showguides="false"
-     inkscape:window-width="1920"
-     inkscape:window-height="1017"
-     inkscape:window-x="-8"
-     inkscape:window-y="176"
-     inkscape:window-maximized="1" />
-  <metadata
-     id="metadata5">
-    <rdf:RDF>
-      <cc:Work
-         rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <g
-     inkscape:label="Layer 1"
-     inkscape:groupmode="layer"
-     id="layer1"
-     transform="translate(-61.214337,-15.767909)">
-    <g
-       id="g841">
-      <g
-         id="layer1-8"
-         transform="matrix(0.26458333,0,0,0.26458333,-81.713247,84.928812)"
-         inkscape:label="Layer 1">
-	<g
-   id="g5653"
-   transform="matrix(4.6848915,0,0,4.6848915,-1145.8937,-2197.6612)">
-		<path
-   style="fill:#269463"
-   inkscape:connector-curvature="0"
-   id="path3495"
-   d="m 471.9,510.8 -3.2,-8.5 c -1.4,-3.5 -4.6,-5.9 -8.6,-5.9 h -1.4 v -73.2 h -69.5 v 40.5 h 9.1 l 10.4,-13 c 2.1,-2.4 5.3,-4 8.8,-4 h 22.2 c 3.5,0 6.6,1.9 8.2,5 l 6.6,12.5 c 0.3,0.5 0.5,1.1 0.5,1.9 0,2.2 -1.9,4.2 -4.2,4.2 -1.8,0 -3,-0.8 -3.8,-2.2 l -5.9,-11.4 h -9.6 l 7.4,18.4 2.2,23.5 h 19 c 3,0 5.4,1.9 6.6,4.5 l 2.1,5.4 H 436 c -2.4,0 -4.5,-1.8 -4.6,-4.2 l -2.2,-20.6 -17.6,36.5 c -1,2.1 -3.2,3.5 -5.8,3.5 h -8.5 l 21.6,-44.7 -6.7,-16.8 -6.4,7.8 c -1.6,2.1 -4.3,3.5 -7.2,3.5 h -9.4 v 52.8 l 15,14.9 H 359.9 V 413.3 H 488 v 128.1 h -14.4 l -14.9,-14.9 v -15.7 h 13.2" />
-
-		
-		<path
-   style="fill:#269463"
-   inkscape:connector-curvature="0"
-   id="path3499"
-   d="m 416,529.8 11.5,11.5 h -13.9 l -15,-14.9 h 9 c 3.1,0 6.2,1.3 8.4,3.4 z" />
-
-	</g>
-
-</g>
-      <circle
-         r="42.5"
-         cy="-150.01096"
-         cx="783.94873"
-         id="path831"
-         style="display:inline;fill:#269463;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         transform="matrix(0.26458333,0,0,0.26458333,-81.713246,84.928812)" />
-    </g>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="svg8" xmlns="http://www.w3.org/2000/svg" width="450.101" height="450.101" viewBox="0 0 450.101 450.101">
+  <defs>
+    <style>
+      .b {
+        fill: #269463;
+      }
+    </style>
+    <clipPath id="circle-clip">
+      <circle cx="50%" cy="50%" r="50%"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#circle-clip)">
+    <rect width="100%" height="100%" fill="white"/>
+    <circle class="b" cx="182.8125" cy="100.054" r="31.875"/>
+    <path class="b" d="M221.3599,450.101l-24.243-24.243c-7.7301-7.3789-18.6225-11.9466-29.5148-11.9466h-31.623l36.4323,36.1896H221.3599Z"/>
+    <path class="b" d="M450.101,16.5156V0H0v450.101h139.7367l-36.7862-36.5411v-185.5216h33.0284c10.1898,0,19.6766-4.9192,25.2985-12.2979l22.4875-27.4065,23.5416,59.0296-75.8952,157.0609h29.8661c9.1354,0,16.8656-4.9192,20.3792-12.2978l61.8407-128.2488,7.7301,72.3816c.3513,8.4329,7.7301,14.7575,16.1629,14.7575h115.2484l-7.3788-18.9738c-4.2164-9.1356-12.6492-15.8115-23.1902-15.8115h-66.7597l-7.7301-82.5713-26.0012-64.6514h33.7313l20.7306,40.0558c2.8109,4.9192,7.0273,7.7301,13.3519,7.7301,8.0815,0,14.7575-7.0273,14.7575-14.7574,0-2.811-.7028-4.9192-1.7569-6.676l-23.1902-43.9208c-5.6219-10.8924-16.5143-17.5684-28.8122-17.5684h-78.0034c-12.2979,0-23.5415,5.6219-30.9203,14.0547l-36.5421,45.6777h-31.9744V51.301h244.2v257.2005h4.9191c14.0547,0,25.2984,8.4328,30.2176,20.7306l11.2437,29.8662h-46.3803v55.1646l35.838,35.8381h67.1124V16.5156H450.101Z"/>
   </g>
 </svg>
