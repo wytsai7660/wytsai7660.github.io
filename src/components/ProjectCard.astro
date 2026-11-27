@@ -17,7 +17,7 @@ const { title, description, link } = Astro.props;
     <p>{description}</p>
     {link && (
       <p class="link">
-        <a href={link.href} target="_blank" rel="noopener noreferrer">
+        <a href={link.href} target="_blank">
           {link.text}
         </a>
       </p>
@@ -42,12 +42,17 @@ const { title, description, link } = Astro.props;
 
   .link {
     margin-top: auto; /* link always at the bottom */
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    display: flex;
+    gap: 1ch;
   }
 
   .link::before {
-    content: "Link: ";
+    content: "Link:";
+  }
+
+  .link a {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 </style>
