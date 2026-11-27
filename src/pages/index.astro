@@ -124,7 +124,7 @@ const projects = [
     margin: 0 auto;
   }
 
-  @media screen and (min-width: 30rem) {
+  @media (width >= 30rem) {
     img {
       max-width: min(75%, 32rem);
       max-height: none;
@@ -134,6 +134,6 @@ const projects = [
   .grid {
     display: grid;
     gap: 2rem;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr));
   }
 </style>
