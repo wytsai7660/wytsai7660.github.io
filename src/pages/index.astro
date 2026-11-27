@@ -1,0 +1,139 @@
+---
+import { Image } from "astro:assets";
+import LifePhoto from "../assets/pineapple_field.png";
+import ProjectCard from "../components/ProjectCard.astro";
+import Layout from "../layouts/Layout.astro";
+
+const skills = [
+  {
+    title: "Programming Languages",
+    items: ["Python", "C++", "TypeScript", "Shell Script", "LaTeX"],
+  },
+  {
+    title: "Machine Learning & CV",
+    items: [
+      "PyTorch Ecosystem",
+      "Hugging Face Ecosystem",
+      "OpenCV",
+      "Scikit-learn",
+      "Pandas & NumPy",
+    ],
+  },
+  {
+    title: "Development & Tools",
+    items: ["Linux", "Git", "GitHub", "Docker", "GitHub Actions"],
+  },
+];
+
+const projects = [
+  {
+    title: "IQA Project",
+    description:
+      "In this study, a modified multimodal large language model-based approach for image quality assessment is proposed.",
+    link: {
+      href: "https://github.com/wytsai7660/iqa-project",
+      text: "wytsai7660/iqa-project",
+    },
+  },
+  {
+    title: "AI CUP 2025",
+    description:
+      "Our team earned an Honorable Mention for a multi-task classification problem on time-series table tennis racket sensor data.",
+    link: {
+      href: "https://github.com/wytsai7660/AI-CUP-2025-Table-Tennis",
+      text: "wytsai7660/AI-CUP-2025-Table-Tennis",
+    },
+  },
+  {
+    title: "Citizen Proposal App",
+    description:
+      "A website that allows citizens to propose ideas to the government, discuss each other's issues, and use AI to simplify proposal searches.",
+    link: {
+      href: "https://github.com/citizen-proposal-APP/CitizenProposalApp",
+      text: "citizen-proposal-APP/CitizenProposalApp",
+    },
+  },
+];
+---
+
+<!-- TODO: This photo is ass, replace it with a better one -->
+<Layout>
+  <section>
+    <h1>Hello, I'm wytsai7660 (蔡維元)</h1>
+    <figure class="terminal-media">
+      <Image src={LifePhoto} priority alt="Me w/ pineapple field" />
+      <figcaption>Pineapple field</figcaption>
+    </figure>
+    <p>
+      As a Computer Science undergraduate, I view this field as my lifelong
+      passion. My interests span a wide range of technologies, with a particular
+      focus on Computer Vision. I am driven by a mission to leverage my
+      knowledge and skills to address tangible, real-world challenges.
+    </p>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Research Interests</h2>
+    <ul>
+      <li>Modern CNNs (e.g., ResNeXt, EfficientNet, ConvNeXt)</li>
+      <li>Vision Transformers</li>
+      <li>Vision Language Models</li>
+      <li>Multimodal LLMs</li>
+    </ul>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Skills</h2>
+    <div class="grid">
+      {skills.map((group) => (
+        <div>
+          <h3>{group.title}</h3>
+          <ul>
+            {group.items.map((item) => (
+              <li>{item}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Portfolio</h2>
+    <div class="grid">
+      {projects.map((project) => (
+        <ProjectCard {...project} />
+      ))}
+    </div>
+  </section>
+</Layout>
+
+<style>
+  img {
+    display: block;
+    max-width: 100%;
+    max-height: 85dvh;
+    width: auto;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  @media screen and (min-width: 30rem) {
+    img {
+      max-width: min(75%, 32rem);
+      max-height: none;
+    }
+  }
+
+  .grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+</style>
