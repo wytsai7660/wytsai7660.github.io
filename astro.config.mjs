@@ -3,6 +3,7 @@ import { defineConfig, fontProviders, svgoOptimizer } from "astro/config";
 
 // https://astro.build/config
 export default defineConfig({
+  site: "https://wytsai7660.is-a.dev",
   fonts: [
     {
       name: "JetBrains Mono",
