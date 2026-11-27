@@ -5,45 +5,59 @@ const email = "wytsai7660@gmail.com";
 const github = "https://github.com/wytsai7660";
 ---
 
-<div class="container">
-  <div class="terminal-nav">
-    <header>
-      <Avatar />
-      <div class="logo terminal-prompt">
-        <a href="/">wytsai7660</a>
-      </div>
-    </header>
+<header class="container terminal-nav">
+  <a href="/" class="logo">
+    <Avatar aria-hidden="true" />
+    <span class="terminal-prompt">
+      <span class="name">wytsai7660</span>
+    </span>
+  </a>
 
-    <nav class="terminal-menu">
-      <ul>
-        <li>
-          <a href={"mailto:" + email}>Email</a>
-        </li>
-        <li>
-          <a href={github} target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </li>
-      </ul>
-    </nav>
-  </div>
-</div>
+  <nav class="terminal-menu">
+    <ul>
+      <li>
+        <a href={"mailto:" + email}>Email</a>
+      </li>
+      <li>
+        <a href={github} target="_blank">
+          GitHub
+        </a>
+      </li>
+    </ul>
+  </nav>
+</header>
 
 <style>
-  header {
+  .logo {
+    flex: none;
+
     display: flex;
     align-items: center;
     gap: var(--global-space);
+
+    /* Only the avatar row should be clickable */
+    /* Turn terminal.css's padding into margin */
+    margin-block: calc(var(--global-space) * 2);
+    padding: 0;
   }
 
   svg {
     width: 2.25rem;
     height: auto;
     border-radius: 4px;
-    flex-shrink: 0;
   }
 
   .terminal-prompt::before {
     content: none;
+  }
+
+  /* Highlight only the name */
+  .logo:is(:hover, :focus-visible) {
+    background: none;
+  }
+
+  .logo:is(:hover, :focus-visible) .name {
+    background-color: var(--primary-color);
+    color: var(--invert-font-color);
   }
 </style>
